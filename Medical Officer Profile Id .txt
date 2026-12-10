@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to click the profile icon to view my Medical Officer ID, name, and account details

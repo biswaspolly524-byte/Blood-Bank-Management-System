@@ -1,0 +1,4 @@
+As a Medical Officer,
+
+I want to see summary cards showing pending reviews, approved donors, rejected donors, and total health checks,
+so that I can easily track donor activities.
