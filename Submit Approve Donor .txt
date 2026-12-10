@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to enter the health check info and click Approve Donor so a healthy donor can be approved for blood donation.
