@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to enter and check a donor's health details like hemoglobin level  so I can decide if they are fit to donate.

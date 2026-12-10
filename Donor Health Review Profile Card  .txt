@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to click the review button on a pending donor to open there profile card and enter all health check details
