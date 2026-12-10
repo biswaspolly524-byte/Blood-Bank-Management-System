@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to enter the health check info and notes, then click reject donor when a donor is not fit to donate blood

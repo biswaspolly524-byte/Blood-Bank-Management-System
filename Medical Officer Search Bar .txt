@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to search donors by name or ID using the top search bar so that I can quickly find a donor's record.
