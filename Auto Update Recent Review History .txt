@@ -1,0 +1,1 @@
+As a Medical Officer, I want the recent reviews list to update automatically right after I approve or reject a donor so I can see the latest review history without refreshing
