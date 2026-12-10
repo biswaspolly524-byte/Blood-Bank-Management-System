@@ -1,0 +1,2 @@
+As a Medical Officer, 
+I want to navigate between Dashboard, Donor Health, Reports, Settings, and Logout from the top navigation bar so that I can easily move across sections of my workspace.

@@ -1,0 +1,2 @@
+As a Medical Officer,
+I want to click the notification bell icon so that I can view alerts for newly assigned donor health reviews.
