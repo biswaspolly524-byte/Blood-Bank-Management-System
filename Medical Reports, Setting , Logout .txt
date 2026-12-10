@@ -1,0 +1,1 @@
+As a Medical Officer, I want to open all donor health Reports, change Settings, and click Logout from the top bar so I can check summaries, update my settings, and log out safely.

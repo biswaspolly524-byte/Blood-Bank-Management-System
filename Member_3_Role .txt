@@ -1,0 +1,12 @@
+Member : 4
+Role : Tester Engineer
+
+Responsibilities :
+1.Check all features
+2.Find mistake and errors
+3.Test each functions
+4.Report Problems
+5.Make sure the system work properly
+
+
+
