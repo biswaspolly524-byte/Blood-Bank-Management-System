@@ -1,0 +1,1 @@
+As a Donor, I want to see my blood type clearly displayed on the dashboard so that my blood group information is always visible and easy to verify.

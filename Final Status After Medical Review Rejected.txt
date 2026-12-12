@@ -1,0 +1,1 @@
+As a Donor, I want to see when my medical review status is Rejected so that I know I am not currently eligible to donate.

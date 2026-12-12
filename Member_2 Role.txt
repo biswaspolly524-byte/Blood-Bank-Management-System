@@ -1,0 +1,10 @@
+Member :2
+Role: Requirement Engineer
+
+
+Responsibilities:
+1.Collect user needs
+2.Write user stories 
+3.List all features 
+4.define status rules
+5.Explain requirements to developers 

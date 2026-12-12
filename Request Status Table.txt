@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to view the Request Status table showing the date, blood group, and status (Fulfilled or Pending) so that I can monitor the progress of each blood request.
