@@ -1,6 +1,0 @@
-USER STORY: US11
-Feature: Settings
-User Role: Admin
-As an admin, I want to access settings so that I can manage system preferences or account settings. The sidebar provides a Settings section. Selecting Settings opens the settings area. Available settings should be clearly labelled.
-
-
