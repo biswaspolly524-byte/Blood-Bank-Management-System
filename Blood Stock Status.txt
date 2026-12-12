@@ -1,0 +1,3 @@
+This column shows the stock condition of each blood group.
+"Optimal" means enough blood is available.
+"Low Stock" means more blood is needed.
