@@ -1,6 +1,0 @@
-USER STORY: US10
-Feature: View Reports
-User Role: Admin
-As an admin, I want to access reports so that I can review blood bank activity and records. The sidebar provides a Reports section. Selecting Reports opens the report area. The report area should present relevant system information in an organized format.
-
-
