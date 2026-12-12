@@ -1,0 +1,8 @@
+USER STORY: US01
+Feature: Login
+User Role: Admin / Donor / Receiver / Doctor
+User Story:
+As a registered user, I want to enter my username and password and log in so that I can access the system according to my role.
+The login page provides username and password fields. The user can select a role: Admin, Donor, Receiver, or Doctor. The user can submit the login form using the Login button. If the credentials are invalid, the system should display an error message.. A successful login should open the appropriate page for the selected role.
+
+

@@ -1,0 +1,45 @@
+﻿Story ID,User Role,Feature,User Story,Acceptance Criteria,Basis / Status
+US01,Admin / Donor / Receiver / Doctor,Login,"As a registered user, I want to enter my username and password and log in so that I can access the system according to my role.","1. The login page provides username and password fields.
+2. The user can select a role: Admin, Donor, Receiver, or Doctor.
+3. The user can submit the login form using the Login button.
+4. If the credentials are invalid, the system should display an error message.
+5. A successful login should open the appropriate page for the selected role.",Visible in login design; login behavior is proposed
+US02,User,Forgot Password,"As a user who cannot remember my password, I want to use the Forgot Password option so that I can recover access to my account.","1. The login page provides a Forgot Password option.
+2. Selecting it opens a password-recovery process.
+3. The system asks for the required account-identification information.
+4. The system provides clear confirmation or error feedback.",Visible link in login design; recovery flow is proposed
+US03,New User,Create Account,"As a new user, I want to create an account so that I can use the Blood Bank Management System.","1. The login page provides a Create a new account option.
+2. Selecting it opens a registration form.
+3. The registration form collects the required user information.
+4. The system validates required fields before creating an account.
+5. The system displays a success or error message.",Visible button in login design; registration flow is proposed
+US04,Admin / Donor / Receiver / Doctor,Role Selection,"As a user, I want to choose my account role on the login page so that I can access the system as the correct type of user.","1. The login page displays Admin, Donor, Receivers, and Doctor role options.
+2. The selected role is clear before login.
+3. The system uses the selected role when processing login.",Visible in login design
+US05,Admin,Dashboard Overview,"As an admin, I want to view a dashboard summary so that I can quickly understand the current blood bank status.","1. The dashboard displays Total Donors.
+2. The dashboard displays Total Patients.
+3. The dashboard displays Blood Stock.
+4. The dashboard displays Requests.
+5. The displayed figures should reflect the system's stored data.",Visible in dashboard design; live data behavior is proposed
+US06,Admin,View Donors,"As an admin, I want to view donor information so that I can check donor records and blood groups.","1. The sidebar provides a Donors section.
+2. The donor list should show available donor records.
+3. The donor information should be readable and organized in a table.",Donors menu visible; detailed donor page is proposed
+US07,Admin,View Patients,"As an admin, I want to view patient information so that I can review current patient records and blood requirements.","1. The sidebar provides a Patients section.
+2. The patient list should show patient names and blood groups.
+3. Where available, the list should show request date and required units.",Patients menu and Current Patients table visible
+US08,Admin,View Blood Stock,"As an admin, I want to view blood stock by blood group so that I can monitor available blood units.","1. The sidebar provides a Blood Stock section.
+2. The stock list should identify each blood group.
+3. The stock list should display available units and status.
+4. Stock information should be presented clearly.",Blood Stock menu and stock summary/table visible
+US09,Admin,Manage Requests,"As an admin, I want to view blood requests so that I can monitor and manage patient requests.","1. The sidebar provides a Requests section.
+2. The dashboard displays the total number of requests.
+3. The request list should show relevant patient, blood group, date, and unit information where available.",Requests menu and request summary visible; management actions are proposed
+US10,Admin,View Reports,"As an admin, I want to access reports so that I can review blood bank activity and records.","1. The sidebar provides a Reports section.
+2. Selecting Reports opens the report area.
+3. The report area should present relevant system information in an organized format.",Reports menu visible; report contents are proposed
+US11,Admin,Settings,"As an admin, I want to access settings so that I can manage system preferences or account settings.","1. The sidebar provides a Settings section.
+2. Selecting Settings opens the settings area.
+3. Available settings should be clearly labelled.",Settings menu visible; settings options are proposed
+US12,Admin / Logged-in User,Log Out,"As a logged-in user, I want to log out so that I can securely end my session.","1. The sidebar provides a Log Out option on the dashboard.
+2. Selecting Log Out ends the current session.
+3. The system returns the user to the login page.",Log Out option visible; session behavior is proposed
