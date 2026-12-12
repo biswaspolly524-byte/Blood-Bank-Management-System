@@ -1,0 +1,2 @@
+The search bar helps staff find information quickly.
+Staff can search by donor name, donor ID or blood group.

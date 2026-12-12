@@ -1,0 +1,2 @@
+This section shows the staff member's personal and account information.
+Staff can view and update their details when needed.
