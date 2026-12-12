@@ -1,5 +1,0 @@
-USER STORY: US06
-Feature: View Donors
-User Role: Admin
-As an admin, I want to view donor information so that I can check donor records and blood groups. The sidebar provides a Donors section. The donor list should show available donor records. The donor information should be readable and organized in a table.
-
