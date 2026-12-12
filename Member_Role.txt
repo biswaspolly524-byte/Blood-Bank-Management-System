@@ -1,3 +1,0 @@
-Role: Staff Management
-I am responsible for the Staff Dashboard of the Blood Bank Management System.
-This part helps staff monitor blood stock and handle donation requests.
