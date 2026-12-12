@@ -1,7 +1,0 @@
-USER STORY: US12
-Feature: Log Out
-User Role: Admin / Logged-in User
-As a logged-in user, I want to log out so that I can securely end my session.
-The sidebar provides a Log Out option on the dashboard. Selecting Log Out ends the current session. The system returns the user to the login page.
-
-
