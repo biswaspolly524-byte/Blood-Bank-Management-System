@@ -1,5 +1,0 @@
-USER STORY: US09
-Feature: Manage Requests
-User Role: Admin
-As an admin, I want to view blood requests so that I can monitor and manage patient requests. The sidebar provides a Requests section. The dashboard displays the total number of requests. The request list should show relevant patient, blood group, date, and unit information where available.
-
