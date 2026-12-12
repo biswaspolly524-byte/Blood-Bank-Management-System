@@ -1,6 +1,0 @@
-USER STORY: US03
-Feature: Create Account
-User Role: New User
-As a new user, I want to create an account so that I can use the Blood Bank Management System.
- The login page provides a Create a new account option .Selecting it opens a registration form. The registration form collects the required user information. The system validates required fields before creating an account. The system displays a success or error message.
-
