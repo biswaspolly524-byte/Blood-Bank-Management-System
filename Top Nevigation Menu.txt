@@ -1,0 +1,3 @@
+The menu is placed at the top of the dashboard.
+It links to Dashboard, Blood Stock, Requests, Settings and Logout.
+Staff can move between pages easily.
