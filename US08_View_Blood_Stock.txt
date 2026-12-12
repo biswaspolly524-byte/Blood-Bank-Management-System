@@ -1,6 +1,0 @@
-USER STORY: US08
-Feature: View Blood Stock
-User Role: Admin
-As an admin, I want to view blood stock by blood group so that I can monitor available blood units. The sidebar provides a Blood Stock section. The stock list should identify each blood group.. The stock list should display available units and status. Stock information should be presented clearly.
-
-
