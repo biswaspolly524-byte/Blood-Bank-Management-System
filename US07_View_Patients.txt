@@ -1,5 +1,0 @@
-USER STORY: US07
-Feature: View Patients
-User Role: Admin
-As an admin, I want to view patient information so that I can review current patient records and blood requirements.
- The sidebar provides a Patients section. The patient list should show patient names and blood groups. Where available, the list should show request date and required units.
