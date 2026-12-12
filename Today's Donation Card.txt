@@ -1,0 +1,2 @@
+This card shows the number of donations received today.
+It helps staff track daily donation activity.
