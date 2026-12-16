@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to provide reasons for my blood request so that medical staff and donors understand the urgency and purpose of the request.

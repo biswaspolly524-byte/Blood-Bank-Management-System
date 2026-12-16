@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to access Settings from the navigation menu so that I can update my preferences and account settings.

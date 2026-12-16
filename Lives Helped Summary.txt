@@ -1,0 +1,1 @@
+As a Donor, I want to view the estimated number of lives helped so that I can see the positive impact of my blood donations.

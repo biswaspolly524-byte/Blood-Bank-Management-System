@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to see the total number of blood requests I have made on the dashboard so that I can keep track of all my submitted requests.

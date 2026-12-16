@@ -1,0 +1,1 @@
+As a Donor, I want to click "My donations" in the navigation menu so that I can view a full record of my blood donations.

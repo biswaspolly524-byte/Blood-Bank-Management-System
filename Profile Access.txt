@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to open my profile from the navigation menu or top-right profile icon so that I can view and manage my personal receiver details.

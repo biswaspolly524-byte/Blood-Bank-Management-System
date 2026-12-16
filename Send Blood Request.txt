@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to click the "Send Request" button after filling out the blood request details so that I can submit my request for blood.

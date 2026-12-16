@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to view my Receiver Dashboard with a supportive tagline so that I can quickly track my blood requests and submit new ones in one place.

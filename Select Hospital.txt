@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to select the hospital where the blood is needed so that the blood request is routed to the right medical facility.

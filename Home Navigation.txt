@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to click the Home button in the navigation menu so that I can return to the main Receiver Dashboard view.

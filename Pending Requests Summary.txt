@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to see the count of my pending blood requests so that I know how many requests are still awaiting fulfillment.

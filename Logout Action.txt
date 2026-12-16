@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to click Logout in the navigation menu so that I can securely sign out of my account.

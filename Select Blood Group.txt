@@ -1,0 +1,1 @@
+As a Blood Receiver, I want to select the required blood group when requesting blood so that donors and hospitals know the exact blood type needed.

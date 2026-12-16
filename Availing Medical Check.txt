@@ -1,0 +1,1 @@
+As a Donor, I want to use the "Availing Medical Check" option on my upcoming appointment so that I can proceed with or track my pre-donation medical checkup.

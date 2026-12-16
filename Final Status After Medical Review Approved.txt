@@ -1,0 +1,1 @@
+As a Donor, I want to see when my medical review status is Approved along with instructions on where to go and what to show so that I can complete my donation and have it added to my donor history.
