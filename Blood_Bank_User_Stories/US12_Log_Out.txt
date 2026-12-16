@@ -1,5 +1,0 @@
-
-As a  user, I want to log out so that I can securely end my task.
-There is a navbar  provides a Log Out option on the dashboard. Selecting Log Out ends the current task . Then system returns the user to the login page.
-
-

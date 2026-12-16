@@ -1,3 +1,0 @@
-
-As a new user, I want to create an account so that I can use the Blood Bank Management System. The login page gives  a Create a new account option . after Selecting it ,then  opens a registration form. The registration form collects the required user information. The system  required fields before creating an account. The system displays a success or error message.
-

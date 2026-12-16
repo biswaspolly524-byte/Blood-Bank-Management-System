@@ -1,4 +1,0 @@
-
-As an admin, I want to see  blood stock by blood group so that I can monitor available blood units. The navbar a Blood Stock section. The stock list can identify each blood group.. The stock list can  display available units and status. Stock information should be presented clearly.
-
-

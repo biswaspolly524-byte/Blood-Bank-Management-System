@@ -1,4 +1,0 @@
-
-As an admin, I want to information about  reports so that I can review blood bank activities and records. The navbar gives  a repot section.  Reports opens the report area. The report area can show current  system information in an organized way.
-
-

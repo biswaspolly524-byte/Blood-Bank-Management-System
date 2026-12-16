@@ -1,5 +1,0 @@
-
-As a user, I want to choose my account role on the login page so that I can observe the system as the correct type of user.
-The login page displays Admin, Donor, Receivers, and Doctor role options. The selected role is clear before login. The system uses the selected role when processing login.
-
-

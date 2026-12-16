@@ -1,2 +1,0 @@
-
-As an admin, I want to see patient information so that I can review current patient records and blood requirements. The  navbar  gives  a Patients section. The patient list can show patient names and blood groups. Where available, the list should show request date and required units.

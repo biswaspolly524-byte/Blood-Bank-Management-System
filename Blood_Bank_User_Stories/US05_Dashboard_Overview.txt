@@ -1,3 +1,0 @@
-
-As an admin, I want to view a dashboard summary so that I can properly  understand the current blood bank status. The dashboard shows total Donors. The dashboard shows Total Patients. The dashboard shows  Blood Stock. The dashboard shows  Requests. 
-
