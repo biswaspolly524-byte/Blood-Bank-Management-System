@@ -1,0 +1,4 @@
+
+As an admin, I want to access settings so that I can manage system  properly or account settings. The navbar provides a Settings section. Selecting function  opens the settings area. Available settings can be help to maintain system clearly .
+
+
