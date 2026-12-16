@@ -1,0 +1,3 @@
+
+As an admin, I want to view donor information so that I can check donor records and blood groups. The navbar shows a Donors section. The donor list can  show available donor records. The donor information can  be readable and organized in a table.
+
