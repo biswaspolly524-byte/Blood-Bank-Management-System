@@ -1,0 +1,2 @@
+
+As a registered user, I want to enter my username and password and log in so that I can access the system according to my role .The login page shows username and password fields. The user can select a role: Admin, Donor, Receiver, or Doctor. The user can submit the login form using the Login button.
