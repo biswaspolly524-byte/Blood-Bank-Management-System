@@ -1,0 +1,3 @@
+This table gives an overview of the blood stock.
+It shows blood group, available units, status and last update.
+Staff can check all groups in one place.

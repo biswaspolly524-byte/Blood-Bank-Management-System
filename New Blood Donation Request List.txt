@@ -1,0 +1,3 @@
+This list shows new requests from donors.
+It includes donor name, donor ID and blood group.
+Staff can review each request and schedule it.

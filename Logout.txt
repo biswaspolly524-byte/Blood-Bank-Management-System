@@ -1,0 +1,2 @@
+The Logout option ends the current staff session.
+It returns to the login page and keeps the account secure.

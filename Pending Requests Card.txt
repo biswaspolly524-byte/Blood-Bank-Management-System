@@ -1,0 +1,2 @@
+This card shows how many requests are still waiting.
+It helps staff know how much work needs attention.

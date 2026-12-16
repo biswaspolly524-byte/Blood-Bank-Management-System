@@ -1,0 +1,2 @@
+This page shows detailed blood stock information.
+Staff can add, update and monitor blood units here.

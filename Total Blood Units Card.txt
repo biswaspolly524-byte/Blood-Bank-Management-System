@@ -1,0 +1,2 @@
+This card shows the total number of blood units available.
+It combines the stock of all blood groups.

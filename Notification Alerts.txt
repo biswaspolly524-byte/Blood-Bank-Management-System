@@ -1,0 +1,3 @@
+The bell icon notifies staff about important updates.
+It includes new donation requests and low stock warnings.
+This helps staff take quick action.

@@ -1,0 +1,2 @@
+This page lets staff manage their preferences.
+They can change their password and notification settings.

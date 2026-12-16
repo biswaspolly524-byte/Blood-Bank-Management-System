@@ -1,0 +1,2 @@
+This column shows when each blood group's stock was last updated.
+It helps staff know whether the information is recent.

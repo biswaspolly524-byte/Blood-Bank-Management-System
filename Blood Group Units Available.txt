@@ -1,0 +1,2 @@
+This column shows the available units of each blood group.
+It covers A+, A-, B+, B-, O+, O-, AB+ and AB-.

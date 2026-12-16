@@ -1,0 +1,9 @@
+Member : 4
+Role : Designer
+
+Responsibilities :
+1. Design the layout of the Staff Dashboard.
+2. Design the summary cards and blood inventory table.
+3. Design the donation request list and Schedule button.
+4. Design the navigation menu, search bar and icons.
+5. Keep the design consistent and easy to use.
